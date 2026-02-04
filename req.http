@@ -1,0 +1,41 @@
+
+
+###
+POST http://localhost:4000/product-api/products
+Content-Type: application/json
+
+{
+    "productName":"ABCDE",
+    "price":1200,
+    "brand":"Apple"
+}
+
+###
+POST http://localhost:4000/user-api/users
+Content-Type: application/json
+
+{
+    "Name":"achutha",
+    "email":"acu12@gmail.com",
+    "password":"ramaya",
+    "cart":[]
+}
+
+### Req to add product to cart
+PUT http://localhost:4000/user-api/user-cart/user-id/69818511152bc5f8539390d1/product-id/698368f6e5e61c4a35e17b77
+//can skip the body because the info is given in the url
+
+
+
+
+
+
+
+
+###
+PUT http://localhost:4000/user-api/user-cart/user-id/69818511152bc5f8539390d1/product-id/69806f6acb3a301bbddab1ee
+
+
+###
+GET http://localhost:4000/user-api/compare/69806f6acb3a301bbddab1ee
+
